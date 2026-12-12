@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебная заявка — Мулеева Богдана</title>
+</head>
+<body>
+
+    <header>
+        <h1>Мой сайт</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="hobby.html">Мои увлечения</a></li>
+                <li><a href="college.html">Мой колледж</a></li>
+                <li><a href="schedule.html">Расписание</a></li>
+                <li><a href="application.html">Заявка</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Заявка на учебный кружок</h1>
+
+        <p>Это учебная форма. Вводите вымышленные данные.
+        Заявка не сохраняется и не поступает организатору.</p>
+
+        <form action="application.html" method="get">
+
+            <p>
+                <label for="student">Учебное имя</label>
+
+                <input type="text" id="student" name="student"
+                       value="Богдана Мулеева" minlength="2" required>
+            </p>
+
+            <p>
+                <label for="email">Учебная почта</label>
+
+                <input type="email" id="email" name="email"
+                       value="bodanoga.muleeva@example.com" required>
+            </p>
+
+            <p>
+                <label for="phone">Телефон из 11 цифр</label>
+
+                <input type="tel" id="phone" name="phone"
+                       value="70000000000"
+                       pattern="[0-9]{11}"
+                       aria-describedby="phone-help">
+                <small id="phone-help">Без пробелов и знака плюс.</small>
+            </p>
+
+            <p>
+                <label for="date">Желаемая дата занятия</label>
+
+                <input type="date" id="date" name="date"
+                       value="2027-01-15" required>
+            </p>
+
+            <fieldset>
+                <legend>Формат занятий</legend>
+
+                <p>
+                    <input type="radio" id="offline" name="format"
+                           value="offline" checked required>
+                    <label for="offline">В колледже</label>
+                </p>
+
+                <p>
+                    <input type="radio" id="online" name="format"
+                           value="online">
+                    <label for="online">Дистанционно</label>
+                </p>
+            </fieldset>
+
+            <p>
+                <label for="topic">Направление</label>
+
+                <select id="topic" name="topic" required>
+                    <option value="">Выберите направление</option>
+                    <option value="html" selected>HTML</option>
+                    <option value="git">Git</option>
+                    <option value="css">CSS</option>
+                </select>
+            </p>
+
+            <p>
+                <input type="checkbox" id="reminder"
+                       name="reminder" value="yes" checked>
+                <label for="reminder">Добавить учебное напоминание</label>
+            </p>
+
+            <p>
+                <label for="comment">Чему хотите научиться?</label>
+
+                <textarea id="comment" name="comment"
+                          rows="4" maxlength="300"
+                          required>Хочу научиться создавать сайты и лучше разбираться в HTML и CSS.</textarea>
+            </p>
+
+            <button type="submit">Отправить учебный пример</button>
+            <button type="reset">Сбросить поля</button>
+
+        </form>
+    </main>
+
+</body>
+</html>
