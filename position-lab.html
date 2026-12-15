@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная позиционирование</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="main-nav" aria-label="Главное меню">
+            <ul>
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="hobby.html">Хобби</a></li>
+                <li><a href="college.html">Колледж</a></li>
+                <li><a href="schedule.html">Расписание</a></li>
+                <li><a href="application.html">Приложение</a></li>
+                <li><a href="club.html">Клуб</a></li>
+                <li><a href="position-lab.html" aria-current="page">Позиционирование</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="top">
+        <h1>Лабораторная позиционирование</h1>
+        <p class="lead">Исследуем relative, absolute и sticky.</p>
+
+        <nav class="page-tools" aria-label="Навигация по странице">
+            <a href="#relative-demo">Relative и absolute</a>
+            <a href="#sticky-demo">Sticky</a>
+            <a href="#top">Наверх</a>
+        </nav>
+
+        <section id="relative-demo">
+            <h2>Relative и absolute</h2>
+            <div class="position-box">
+                <span class="badge">Новинка</span>
+                <h3>Учебная карточка</h3>
+                <p>Значок размещён относительно этой карточки.</p>
+            </div>
+        </section>
+
+        <section id="sticky-demo" class="long-text">
+            <h2>Проверка прокрутки</h2>
+            <p>Уменьшите высоту окна и прокрутите страницу.</p>
+            <p>Позиционирование помогает управлять расположением элементов на странице.</p>
+            <p>Свойство relative позволяет смещать элемент относительно его обычного положения.</p>
+            <p>Свойство absolute позволяет расположить элемент относительно ближайшего позиционированного родителя.</p>
+            <p>Свойство sticky закрепляет элемент при прокрутке страницы.</p>
+            <p>CSS помогает создавать удобные и понятные интерфейсы.</p>
+            <p>Прокрутите страницу вниз, чтобы проверить работу закреплённой панели.</p>
+            <p>Это дополнительный текст для проверки поведения элементов.</p>
+            <p>Продолжайте прокрутку страницы и наблюдайте за панелью.</p>
+            <p>После завершения проверки вернитесь к началу страницы.</p>
+        </section>
+
+    </main>
+
+    <footer class="page-footer">
+        <p>Автор: Мулеева Богдана. Учебная практика УП.06.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,6 +1,7 @@
 body {
     color: #243142;
     background-color: #f5f7fa;
+    min-height: 100vh;
 }
 
 p {
@@ -139,6 +140,7 @@ header, main, footer {
 
 main {
     padding-block: 2rem;
+    flex: 1;
 }
 
 section {
@@ -430,10 +432,23 @@ button {
     display: flex;
     flex-direction: column;
     min-width: 0;
-    padding: 1rem;
+    padding: 3rem 1rem 1rem;
     border: 1px solid #c9d3dd;
     border-radius: 0.5rem;
     background-color: #ffffff;
+    position: relative;
+}
+
+.card-badge {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    color: #ffffff;
+    background-color: #8a2c2c;
+    font-size: 0.8rem;
+    font-weight: 700;
 }
 
 .product-card img {
@@ -482,5 +497,139 @@ button {
 @media (max-width: 375px) {
     .grid-demo {
         grid-template-columns: 1fr;
+    }
+}
+
+.position-box {
+    position: relative;
+    max-width: 32rem;
+    padding: 2.5rem 1rem 1rem;
+    border: 1px solid #9fb3c8;
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+}
+
+.badge {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    color: #ffffff;
+    background-color: #8a2c2c;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.page-tools {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-block: 1rem;
+    padding: 0.75rem;
+    border: 1px solid #9fb3c8;
+    background-color: #f5f7fa;
+}
+
+.page-tools a {
+    display: inline-block;
+    padding: 0.35rem 0.6rem;
+}
+
+.flex-demo {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    min-height: 10rem;
+    padding: 1rem;
+    border: 1px solid #9fb3c8;
+}
+
+.flex-item {
+    flex: 1 1 10rem;
+    padding: 0.75rem;
+    border: 1px solid #6f8498;
+    background-color: #eef4f8;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid #9fb3c8;
+    background-color: #f5f7fa;
+}
+
+.actions-status {
+    margin: 0;
+}
+
+.actions-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.actions button {
+    padding: 0.6rem 1rem;
+    border: 1px solid #6f8498;
+    border-radius: 0.35rem;
+    background-color: #eef4f8;
+    color: #17365d;
+    font: inherit;
+    cursor: pointer;
+}
+
+.profile-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid #9fb3c8;
+    border-radius: 0.5rem;
+}
+
+.profile-avatar {
+    width: 8rem;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+.profile-text {
+    flex: 1 1 16rem;
+}
+
+.profile-text h3 {
+    margin-top: 0;
+}
+
+.profile-link {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border: 1px solid #6f8498;
+    border-radius: 0.35rem;
+    color: #17365d;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .actions {
+        align-items: flex-start;
+    }
+
+    .profile-row {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
