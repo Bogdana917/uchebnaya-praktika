@@ -245,3 +245,90 @@ const luckyNumber = 3;
 for (let i = 1; i <= 10; i++) {
     console.log(`${luckyNumber} x ${i} = ${luckyNumber * i}`);
 }
+
+// ===== Задача 9. Функции =====
+
+function greet(name) {
+    return `Привет, ${name}! Добро пожаловать на сайт.`;
+}
+
+console.log(greet(studentName));
+
+function test() {
+    const inside = 'внутри';
+    console.log(inside);
+}
+
+test();
+// console.log(inside);
+
+function getMark(points) {
+    if (points >= 90) {
+        return 5;
+    } else if (points >= 75) {
+        return 4;
+    } else if (points >= 60) {
+        return 3;
+    } else {
+        return 2;
+    }
+}
+
+console.log(getMark(95));
+console.log(getMark(80));
+console.log(getMark(65));
+console.log(getMark(30));
+
+// ===== Задача 10. Стрелочные функции =====
+
+const square = (number) => number * number;
+const sumNumbers = (a, b) => a + b;
+const getMaximum = (a, b) => a > b ? a : b;
+
+console.log(square(7));
+console.log(sumNumbers(30, 38));
+console.log(getMaximum(5, 3));
+
+// ===== Задача 11. Массивы =====
+
+const subjects = ['Математика', 'Физика', 'История'];
+
+console.log('Длина массива:', subjects.length);
+console.log('Первый предмет:', subjects[0]);
+
+const removedSubject = subjects.pop();
+console.log('Удалённый предмет:', removedSubject);
+
+const grades = [5, 4, 4, 4, 4];
+
+function getAverage(list) {
+    const total = list.reduce((sum, grade) => sum + grade, 0);
+    return total / list.length;
+}
+
+console.log('Средняя оценка:', getAverage(grades).toFixed(2));
+console.log('Лучшая оценка:', Math.max(...grades));
+console.log(subjects[10]);
+
+// ===== Задача 12. map и filter =====
+
+const numbers = [2, 4, 6, 8, 10];
+
+const doubled = numbers.map(number => number * 2);
+const big = numbers.filter(number => number > 5);
+
+console.log('Удвоенные числа:', doubled);
+console.log('Числа больше 5:', big);
+console.log('Исходный массив:', numbers);
+
+// ===== Самостоятельная часть пары 24 =====
+
+function analyzeGrades(list) {
+    console.log('Количество оценок:', list.length);
+    console.log('Средний балл:', getAverage(list).toFixed(2));
+
+    const twos = list.filter(grade => grade === 2);
+    console.log('Количество двоек:', twos.length);
+}
+
+analyzeGrades(grades);
