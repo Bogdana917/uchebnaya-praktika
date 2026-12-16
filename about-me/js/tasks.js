@@ -82,4 +82,166 @@ console.log("Первые пять символов:", myPhrase.slice(0, 5));
 console.log("Фраза заглавными буквами:", myPhrase.toUpperCase());
 console.log("Есть ли слово JavaScript:", myPhrase.includes("JavaScript"));
 
-console.log("Привет")
+console.log("Привет");
+// ===== Пара 23: условия и циклы =====
+
+// Задача 5. Чётное или нечётное, знак числа
+const number = 17;
+
+if (number % 2 === 0) {
+    console.log(number + " — чётное");
+} else {
+    console.log(number + " — нечётное");
+}
+
+if (number > 0) {
+    console.log("Положительное");
+} else if (number < 0) {
+    console.log("Отрицательное");
+} else {
+    console.log("Ноль");
+}
+
+const userNumber = Number(prompt("Введите целое число"));
+
+if (Number.isNaN(userNumber)) {
+    console.log("Это не число");
+} else if (userNumber % 2 === 0) {
+    console.log(userNumber + " — чётное");
+} else {
+    console.log(userNumber + " — нечётное");
+}
+// Задача 6. Оценка по баллам
+const score = 78;
+let mark;
+
+if (score < 0 || score > 100) {
+    console.log("Ошибка: баллы должны быть от 0 до 100");
+} else if (score >= 90) {
+    mark = 5;
+} else if (score >= 75) {
+    mark = 4;
+} else if (score >= 60) {
+    mark = 3;
+} else {
+    mark = 2;
+}
+
+if (score >= 0 && score <= 100) {
+    console.log(`Баллов: ${score}, оценка: ${mark}`);
+}
+
+// Проверка разницы между == и ===
+console.log(5 == "5");
+console.log(5 === "5");
+// ===== Задача 7. День недели =====
+
+const dayNumber = 3;
+let dayName;
+
+switch (dayNumber) {
+    case 1:
+        dayName = 'понедельник';
+        break;
+    case 2:
+        dayName = 'вторник';
+        break;
+    case 3:
+        dayName = 'среда';
+        break;
+    case 4:
+        dayName = 'четверг';
+        break;
+    case 5:
+        dayName = 'пятница';
+        break;
+    case 6:
+        dayName = 'суббота';
+        break;
+    case 7:
+        dayName = 'воскресенье';
+        break;
+    default:
+        dayName = 'такого дня нет';
+}
+
+console.log(`День ${dayNumber}: ${dayName}`);
+
+const isWeekend = dayNumber === 6 || dayNumber === 7;
+console.log('Выходной:', isWeekend);
+// Времена года
+
+const monthNumber = 12;
+let season;
+
+switch (monthNumber) {
+    case 12:
+    case 1:
+    case 2:
+        season = 'зима';
+        break;
+
+    case 3:
+    case 4:
+    case 5:
+        season = 'весна';
+        break;
+
+    case 6:
+    case 7:
+    case 8:
+        season = 'лето';
+        break;
+
+    case 9:
+    case 10:
+    case 11:
+        season = 'осень';
+        break;
+
+    default:
+        season = 'такого месяца нет';
+}
+
+console.log(`Месяц ${monthNumber}: ${season}`);
+// ===== Задача 8. Циклы =====
+
+// Таблица умножения на 7
+for (let i = 1; i <= 10; i++) {
+    console.log(`${7} x ${i} = ${7 * i}`);
+}
+
+
+const n = 5;
+let sum = 0;
+let k = 1;
+
+while (k <= n) {
+    sum = sum + k;
+    k = k + 1;
+}
+
+console.log(`Сумма чисел от 1 до ${n}: ${sum}`);
+let counter = 1;
+
+while (counter <= 10) {
+
+    if (counter === 3) {
+        counter++;
+        continue;
+    }
+
+    if (counter === 8) {
+        break;
+    }
+
+    console.log(counter);
+    counter++;
+
+}// Таблица умножения на счастливое число 3
+
+const luckyNumber = 3;
+
+for (let i = 1; i <= 10; i++) {
+    console.log(`${luckyNumber} x ${i} = ${luckyNumber * i}`);
+}
