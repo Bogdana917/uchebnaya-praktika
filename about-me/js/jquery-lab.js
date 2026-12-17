@@ -1,0 +1,89 @@
+console.log('jQuery подключена');
+console.log('Версия:', $.fn.jquery);
+
+// Задача 1. Изменение текста
+
+$('#change-btn').click(function () {
+    $('#message')
+        .text('Я изучаю jQuery')
+        .css('color', 'green')
+        .css('font-size', '24px');
+});
+
+// Задача 2. Скрытие и показ блока
+
+$('#hide-btn').click(function () {
+    $('#info-box').hide();
+});
+
+$('#show-btn').click(function () {
+    $('#info-box').show();
+});
+
+$('#toggle-btn').click(function () {
+    $('#info-box').toggle();
+});
+
+// Задача 3. Приветствие пользователя
+
+$('#hello-btn').click(function () {
+    const name = $('#name-input').val().trim();
+
+    if (name.length < 2) {
+        $('#hello-result')
+            .text('Введите имя')
+            .css('color', 'red');
+    } else {
+        $('#hello-result')
+            .text('Привет, ' + name + '!')
+            .css('color', 'green');
+    }
+});
+
+// Задача 4. AJAX
+
+$('#load-btn').click(function () {
+
+    $('#users').text('Загрузка...');
+
+    $.ajax({
+        url: 'https://jsonplaceholder.typicode.com/users',
+        method: 'GET',
+
+        success: function (users) {
+
+            $('#users').empty();
+
+            for (const user of users) {
+
+                const card = $('<div>').addClass('card');
+
+                $('<h3>').text(user.name).appendTo(card);
+                $('<p>').text(user.email).appendTo(card);
+                $('<p>').text(user.phone).appendTo(card);
+                $('<p>').text(user.address.city).appendTo(card);
+
+                $('#users').append(card);
+            }
+
+            $('<p>')
+                .text('Количество пользователей: ' + users.length)
+                .appendTo('#users');
+        },
+
+        error: function () {
+            $('#users').text('Ошибка загрузки');
+        }
+    });
+
+});
+
+// Итоговое задание. Информация о курсе
+
+$('#course-info').text(
+    'Дисциплина: JavaScript. Группа: ИС-2К-25. Студент: Богдана Мулеева.'
+);
+
+$('#course-btn').click(function () {
+    $('#course-info').toggle();
+});
